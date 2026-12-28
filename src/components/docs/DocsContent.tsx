@@ -398,54 +398,42 @@ function InstallationContent() {
       </Section>
 
       <Section id="manual-install" title="Manual Installation">
-        <Tabs
-          className="[&>[role=tabpanel]]:min-w-0"
-          items={[
-            {
-              id: "unix",
-              label: "Linux & macOS",
-              icon: FaLinux,
-              content: (
-                <div className="space-y-3">
-                  <p>Clone NitroVim into your Neovim config directory:</p>
-                  <CodeSnippet
-                    language="bash"
-                    title="Clone NitroVim on Linux or macOS"
-                    code={`git clone https://github.com/NitroVim/NitroVim ~/.config/nvim`}
-                  />
-                  <p className="text-xs text-fg-subtle">
-                    If you already have a config, back it up first (see below). On the first launch,
-                    lazy.nvim installs itself and boots the plugin suite automatically.
-                  </p>
-                </div>
-              ),
-            },
-            {
-              id: "windows",
-              label: "Windows",
-              icon: FaWindows,
-              content: (
-                <div className="space-y-3">
-                  <p>Install Neovim with winget (or Chocolatey):</p>
-                  <CodeSnippet
-                    language={POWERSHELL}
-                    title="Install Neovim on Windows"
-                    code={`winget install Neovim.Neovim
-
-# OR with Chocolatey
-choco install neovim`}
-                  />
-                  <p>Then clone NitroVim into your local Neovim config directory:</p>
-                  <CodeSnippet
-                    language={POWERSHELL}
-                    title="Clone NitroVim on Windows"
-                    code={`git clone https://github.com/NitroVim/NitroVim "$env:LOCALAPPDATA\\nvim"`}
-                  />
-                </div>
-              ),
-            },
-          ]}
-        />
+        <div className="space-y-3">
+          <p>Clone NitroVim into your Neovim config directory:</p>
+          <CodeSnippet
+            language="bash"
+            title="Clone NitroVim on Linux or macOS"
+            showLineNumbers={false}
+            code={`git clone https://github.com/NitroVim/NitroVim ~/.config/nvim`}
+          />
+          <p className="text-xs text-fg-subtle">
+            If you already have a config, back it up first (see below). On the first launch,
+            lazy.nvim installs itself and boots the plugin suite automatically.
+          </p>
+        </div>
+        <div className="space-y-3">
+          <p>Install Neovim with winget (or Chocolatey):</p>
+          <CodeSnippet
+            language={POWERSHELL}
+            title="Install Neovim on Windows"
+            showLineNumbers={false}
+            code={"choco install neovim"}
+          />
+          <p>OR with Chocolatey</p>
+          <CodeSnippet
+            language={POWERSHELL}
+            title="Install Neovim on Windows"
+            showLineNumbers={false}
+            code={"choco install neovim"}
+          />
+          <p>Then clone NitroVim into your local Neovim config directory:</p>
+          <CodeSnippet
+            language={POWERSHELL}
+            showLineNumbers={false}
+            title="Clone NitroVim on Windows"
+            code={`git clone https://github.com/NitroVim/NitroVim "$env:LOCALAPPDATA\\nvim"`}
+          />
+        </div>
       </Section>
 
       <Section id="installing-lazygit" title="Installing Lazygit">
