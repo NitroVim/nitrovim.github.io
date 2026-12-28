@@ -29,14 +29,14 @@ import {
   FaRocket,
   FaSearch,
   FaTools,
-  FaWindows,
-  FaLinux,
   FaBug,
   FaInfoCircle,
   FaBoxOpen,
   FaClipboardList,
   FaPlug,
   FaLightbulb,
+  FaLinux,
+  FaWindows,
 } from "react-icons/fa";
 import type { IconType } from "react-icons";
 import { navigateTo } from "../../utils/navigation";
@@ -71,7 +71,7 @@ function Section({
   return (
     <section id={id} className="scroll-mt-28 space-y-4">
       <h2 className="text-2xl font-semibold tracking-tight text-fg">{title}</h2>
-      <div className="space-y-4 text-sm leading-7 text-fg-muted">{children}</div>
+      <div className="space-y-4">{children}</div>
     </section>
   );
 }
@@ -399,7 +399,10 @@ function InstallationContent() {
 
       <Section id="manual-install" title="Manual Installation">
         <div className="space-y-3">
-          <p>Clone NitroVim into your Neovim config directory:</p>
+          <p className="flex gap-2 items-center">
+            <FaLinux />
+            Clone NitroVim into your Neovim config directory:
+          </p>
           <CodeSnippet
             language="bash"
             title="Clone NitroVim on Linux or macOS"
@@ -412,7 +415,10 @@ function InstallationContent() {
           </p>
         </div>
         <div className="space-y-3">
-          <p>Install Neovim with winget (or Chocolatey):</p>
+          <p className="flex gap-2 items-center">
+            <FaWindows />
+            Install Neovim with winget (or Chocolatey):
+          </p>
           <CodeSnippet
             language={POWERSHELL}
             title="Install Neovim on Windows"
