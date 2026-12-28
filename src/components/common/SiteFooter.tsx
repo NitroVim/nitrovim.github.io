@@ -51,7 +51,7 @@ const socials = [
 
 export default function SiteFooter() {
   return (
-    <div className="footer-static-links mx-auto w-full max-w-6xl pb-6 sm:px-6">
+    <div className="footer-static-links mx-auto w-full max-w-7xl px-4 pb-6 sm:px-6 lg:px-8">
       <Footer
         variant="glass"
         brand={
