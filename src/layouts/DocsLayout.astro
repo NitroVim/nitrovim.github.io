@@ -1,0 +1,19 @@
+---
+import Layout from "./Layout.astro";
+import DocsShell from "../components/docs/DocsShell";
+import { docsData } from "../data/docsContent";
+
+interface Props {
+  slug: string;
+}
+
+const { slug } = Astro.props;
+const currentDoc = docsData[slug] || docsData.introduction;
+---
+
+<Layout
+  title={`${currentDoc.title} - NitroVim Documentation`}
+  description={currentDoc.description}
+>
+  <DocsShell slug={slug} client:load />
+</Layout>
