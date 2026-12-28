@@ -1,1 +1,1 @@
-# ⚡ NitroVim Website
+# NitroVim Website
