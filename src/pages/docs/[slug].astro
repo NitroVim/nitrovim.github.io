@@ -1,0 +1,14 @@
+---
+import DocsLayout from "../../layouts/DocsLayout.astro";
+import { docsData } from "../../data/docsContent";
+
+export function getStaticPaths() {
+  return Object.keys(docsData).map((slug) => ({
+    params: { slug },
+  }));
+}
+
+const { slug } = Astro.params;
+---
+
+<DocsLayout slug={slug as string} />
