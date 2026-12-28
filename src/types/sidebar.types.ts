@@ -1,15 +1,4 @@
-import type { JSX } from "astro/jsx-runtime";
+import type { NavItem, NavSection } from "@nitrobrain/ui";
 
-interface SidebarSubItem {
-  title: string;
-  href: string;
-}
-
-interface SidebarItem {
-  title: string;
-  icon: JSX.Element;
-  id: string;
-  items: SidebarSubItem[];
-}
-
-export { type SidebarSubItem, type SidebarItem };
+export type SidebarSubItem = NavItem;
+export type SidebarItem = NavSection;
