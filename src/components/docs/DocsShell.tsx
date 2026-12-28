@@ -7,7 +7,7 @@ import {
   Panel,
   Sidebar,
 } from "@nitrobrain/ui";
-import { FaArrowLeft, FaArrowRight, FaBars } from "react-icons/fa";
+import { FaArrowLeft, FaArrowRight, FaBars, FaHome } from "react-icons/fa";
 import { docsData } from "../../data/docsContent";
 import { docsSidebarSections } from "../../data/sidebar";
 import { navigateTo } from "../../utils/navigation";
@@ -181,7 +181,7 @@ export default function DocsShell({ slug }: DocsShellProps) {
             </Button>
             <Breadcrumbs
               items={[
-                { label: "Home", href: "/" },
+                { label: "Home", href: "/", icon: FaHome },
                 { label: "Docs", href: "/docs" },
                 { label: currentDoc.title },
               ]}
