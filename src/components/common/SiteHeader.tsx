@@ -1,4 +1,4 @@
-import { Badge, Button, Kbd, Navbar, ThemeToggle } from "@nitrobrain/ui";
+import { Button, Kbd, Navbar, ThemeToggle } from "@nitrobrain/ui";
 import { FaGithub, FaSearch } from "react-icons/fa";
 import { navigateTo } from "../../utils/navigation";
 
@@ -61,9 +61,6 @@ export default function SiteHeader({ activeItemId, onOpenSearch }: SiteHeaderPro
                 <Kbd keys={["cmd", "k"]} size="xs" className="hidden lg:inline-flex" />
               </Button>
             )}
-            <Badge variant="info" size="sm" className="hidden sm:inline-flex">
-              v2.0.0
-            </Badge>
             <ThemeToggle size="sm" themes={["white", "dark"]} />
             <Button
               onClick={() => navigateTo("https://github.com/NitroVim/NitroVim", true)}
